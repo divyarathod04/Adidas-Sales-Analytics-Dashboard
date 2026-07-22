@@ -8,38 +8,33 @@
 
 This project analyzes Adidas US sales data using Power BI.
 
-## Objectives
-- Analyze total sales
-- Compare regional performance
-- Identify top-selling products
-- Study retailer performance
-- Analyze monthly sales trends
+## 🛠 Tools & Technologies
 
-## Tools Used
 - Power BI
+- Power Query
+- DAX
 - Microsoft Excel
 
-## Dashboard Features
-- KPI Cards
-- Sales Trend
+## 📈 Dashboard Features
+
+- Sales KPI Cards
 - Region-wise Analysis
 - Product-wise Analysis
-- Retailer Analysis
+- Retailer Performance
+- Monthly Sales Trend
 - Interactive Filters
 
-## Dataset
+## 📌 Key Insights
+
+- Identified top-performing regions.
+- Compared retailer-wise sales.
+- Analyzed monthly sales trends.
+- Evaluated product category performance.
+
+## 📂 Dataset
+
 Adidas US Sales Dataset
 
-## Key Insights
-- Highest revenue generating region
-- Best performing retailer
-- Monthly sales trends
-- Top product categories
+## 👩‍💻 Author
 
-## Files Included
-- Adidas Sales Dashboard.pbix
-- Adidas_US_Sales.csv
-- Dashboard Screenshot.png
-
-## Author
 Divya Rathod
