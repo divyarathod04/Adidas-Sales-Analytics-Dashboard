@@ -1,6 +1,11 @@
 # Adidas-Sales-Analytics-Dashboard
 
+## 📊 Dashboard Preview
+
+![Dashboard](dashboard.png)
+
 ## Project Overview
+
 This project analyzes Adidas US sales data using Power BI.
 
 ## Objectives
